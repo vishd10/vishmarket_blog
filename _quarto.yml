@@ -3,19 +3,19 @@ project:
   output-dir: docs
   
 website:
-  description: "A blog built with Quarto"
-  title: "Vish's Health Data Science Blog"
+  title: "vish's health data science and health economics blog"
+  site-url: https://vishd10.github.io/vishmarket_blog/
   navbar:
     right:
       - about.qmd
+      - icon: linkedin
+        href: https://www.linkedin.com/in/vaishnavi-dalvi-a22894243
       - icon: github
-        href: https://github.com/
-      - icon: bluesky
-        href: https://bsky.app/
+        href: https://github.com/vishd10
 format:
   html:
     theme:
-      - cosmo
+      - journal
       - brand
     css: styles.css
 

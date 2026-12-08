@@ -1,13 +1,15 @@
 ---
-title: "vishmarket_blog"
+title: "Code | Cost | Care"
 listing:
   contents: posts
   feed: true
   sort: "date desc"
   type: default
   categories: true
-  sort-ui: false
-  filter-ui: false
+  sort-ui: true
+  filter-ui: true
 page-layout: full
 title-block-banner: true
 ---
+
+Hi, I'm Vish, a physiotherapist working as a rehabilitation consultant while studying a Master of Health Data Science. Here I write about health data science reports and health economic evaluations. My special interests include work health and safety, neurological conditions and economics of rehabilitation.

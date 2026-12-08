@@ -1,0 +1,15 @@
+{
+  "hash": "5ac5a50bb5987d21a7612db6cdfddf3b",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"data analysis\"\noutput: html_document\n---\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

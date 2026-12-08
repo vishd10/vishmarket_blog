@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>vish&#39;s health data science and health economics blog</title>
+<link>https://vishd10.github.io/vishmarket_blog/</link>
+<atom:link href="https://vishd10.github.io/vishmarket_blog/index.xml" rel="self" type="application/rss+xml"/>
+<description></description>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Tue, 08 Dec 2026 12:03:39 GMT</lastBuildDate>
+<item>
+  <title>healthcare economics</title>
+  <link>https://vishd10.github.io/vishmarket_blog/posts/healthcare economics.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+
+
+ ]]></description>
+  <guid>https://vishd10.github.io/vishmarket_blog/posts/healthcare economics.html</guid>
+  <pubDate>Tue, 08 Dec 2026 12:03:39 GMT</pubDate>
+</item>
+<item>
+  <title>data analysis</title>
+  <link>https://vishd10.github.io/vishmarket_blog/posts/data analysis.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+
+
+
+ ]]></description>
+  <guid>https://vishd10.github.io/vishmarket_blog/posts/data analysis.html</guid>
+  <pubDate>Tue, 08 Dec 2026 12:03:39 GMT</pubDate>
+</item>
+</channel>
+</rss>
