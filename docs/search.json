@@ -4,7 +4,7 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Hi, I'm Vish. I'm a physiotherapist and aspiring health data scientist, interested in where clinical practice, data and health economics meet.\nI currently work as a rehabilitation consultant, helping injured workers return to work or move into new roles. Before that, I worked as a physiotherapist in community neurorehabilitation, seeing clients across NDIS, Support at Home, aged care, DVA and WorkCover. Working on the ground showed me how much better decisions could be with better data, and that's what led me to data science.\nI'm completing a Master of Science in Health Data Science at UNSW, graduating in 2027. I mostly work in R, and also use Python, SQL and SAS. I'm especially interested in statistical modelling, survival analysis and health economic evaluation.\nMy interest in health economics started with my Honours research at Griffith University, where I looked at the costs of work-related musculoskeletal disorders among Australian sonographers.\n## What I write about\n- Health data science reports and analyses\n- Health economic evaluations\n- My special interests: work health and safety, neurological conditions and the health of older Australians\n## Education\n**UNSW Sydney** | Master of Science in Health Data Science | 2025 to 2027\n**Griffith University** | Bachelor of Physiotherapy (Honours), Class I | 2024\n## Contact\nFeel free to connect with me on LinkedIn. I'm always happy to chat with people working in health research, government and academia."
+    "text": "Hi, I’m Vish. I’m a physiotherapist and aspiring health data scientist, interested in where clinical practice, data and health economics meet.\nI currently work as a rehabilitation consultant, helping injured workers return to work or move into new roles. Before that, I worked as a physiotherapist in community neurorehabilitation, seeing clients across NDIS, Support at Home, aged care, DVA and WorkCover. Working on the ground showed me how much better decisions could be with better data, and that’s what led me to data science.\nI’m completing a Master of Science in Health Data Science at UNSW, graduating in 2027. I mostly work in R, and also use Python, SQL and SAS. I’m especially interested in statistical modelling, survival analysis and health economic evaluation.\nMy interest in health economics started with my Honours research at Griffith University, where I looked at the costs of work-related musculoskeletal disorders among Australian sonographers."
   },
   {
     "objectID": "index.html",
@@ -12,5 +12,26 @@
     "title": "Code | Cost | Care",
     "section": "",
     "text": "Hi, I’m Vish, a physiotherapist working as a rehabilitation consultant while studying a Master of Health Data Science. Here I write about health data science reports and health economic evaluations. My special interests include work health and safety, neurological conditions and economics of rehabilitation.\n\n\n\n\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nhealthcare economics\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\ndata analysis\n\n\n\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html#what-i-write-about",
+    "href": "about.html#what-i-write-about",
+    "title": "About",
+    "section": "What I write about",
+    "text": "What I write about\n\nHealth data science reports and analyses\nHealth economic evaluations\nMy special interests: work health and safety, neurological conditions and the health of older Australians"
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "Education",
+    "text": "Education\nUNSW Sydney | Master of Science in Health Data Science | 2025 to 2027\nGriffith University | Bachelor of Physiotherapy (Honours), Class I | 2024"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "Contact",
+    "text": "Contact\nFeel free to connect with me on LinkedIn. I’m always happy to chat with people working in health research, government and academia."
   }
 ]

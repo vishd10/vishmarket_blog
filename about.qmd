@@ -8,11 +8,10 @@ about:
       text: LinkedIn
       href: https://www.linkedin.com/in/vaishnavi-dalvi-a22894243/
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/vishd10
 ---
 
-```         
 Hi, I'm Vish. I'm a physiotherapist and aspiring health data scientist, interested in where clinical practice, data and health economics meet.
 
 I currently work as a rehabilitation consultant, helping injured workers return to work or move into new roles. Before that, I worked as a physiotherapist in community neurorehabilitation, seeing clients across NDIS, Support at Home, aged care, DVA and WorkCover. Working on the ground showed me how much better decisions could be with better data, and that's what led me to data science.
@@ -36,4 +35,3 @@ My interest in health economics started with my Honours research at Griffith Uni
 ## Contact
 
 Feel free to connect with me on LinkedIn. I'm always happy to chat with people working in health research, government and academia.
-```
