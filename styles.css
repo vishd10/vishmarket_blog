@@ -1,3 +1,6 @@
-.about-contents {
-  text-align: left;
+#quarto-document-content p,
+#quarto-document-content ul,
+#quarto-document-content li,
+#quarto-document-content h2 {
+  text-align: left !important;
 }
